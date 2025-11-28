@@ -1,0 +1,185 @@
+/* RESET AND FIX WHITE TEXT ISSUE */
+.settings-container {
+    color: #2d3748 !important;
+    background: #f8fafc !important;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.settings-header h1 {
+    color: #2d3748 !important;
+    font-size: 2.5rem;
+    margin-bottom: 8px;
+    font-weight: 700;
+}
+
+.settings-header p {
+    color: #718096 !important;
+    font-size: 1.1rem;
+}
+
+/* FIX ALL TEXT ELEMENTS */
+.settings-section h2 {
+    color: #2d3748 !important;
+    font-size: 1.8rem;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.settings-section p {
+    color: #718096 !important;
+}
+
+.form-group label {
+    color: #4a5568 !important;
+    font-weight: 600;
+    margin-bottom: 6px;
+    font-size: 0.9rem;
+}
+
+/* FIX FORM INPUTS */
+.form-group input,
+.form-group textarea,
+.form-group select {
+    color: #2d3748 !important;
+    background: #ffffff !important;
+    border: 2px solid #e2e8f0 !important;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 1rem;
+    width: 100%;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #a0aec0 !important;
+}
+
+/* FIX DEBUG INFO */
+.debug-info {
+    color: #2d3748 !important;
+    background-color: #f7fafc !important;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+}
+
+.debug-info strong {
+    color: #2d3748 !important;
+}
+
+/* FIX ALERTS */
+.alert {
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: 500;
+    color: #2d3748 !important;
+}
+
+.alert-error {
+    background-color: #fed7d7 !important;
+    color: #e53e3e !important;
+    border: 1px solid #feb2b2;
+}
+
+.alert-success {
+    background-color: #f0fff4 !important;
+    color: #38a169 !important;
+    border: 1px solid #9ae6b4;
+}
+
+/* FIX ERROR STATES */
+.field-error {
+    color: #e53e3e !important;
+    font-size: 0.8rem;
+    margin-top: 4px;
+}
+
+.form-group input.error,
+.form-group textarea.error {
+    border-color: #e53e3e !important;
+    background-color: #fff5f5 !important;
+}
+
+/* FIX DISABLED INPUT */
+.disabled-input {
+    background-color: #f7fafc !important;
+    color: #718096 !important;
+    cursor: not-allowed;
+}
+
+/* FIX BUTTON */
+.update-btn {
+    background: #3182ce !important;
+    color: white !important;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.update-btn:hover:not(:disabled) {
+    background: #2c5282 !important;
+}
+
+/* FIX LOADING STATES */
+.loading {
+    color: #2d3748 !important;
+    text-align: center;
+    padding: 40px;
+}
+
+.loading p {
+    color: #718096 !important;
+}
+
+/* ENSURE ALL TEXT IS VISIBLE */
+* {
+    color: #2d3748 !important;
+}
+
+.settings-container * {
+    color: inherit !important;
+}
+
+/* SPECIFIC OVERRIDES FOR MAXIMUM VISIBILITY */
+.settings-section {
+    background: white !important;
+    color: #2d3748 !important;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.settings-section * {
+    color: #2d3748 !important;
+}
+
+.form-group {
+    color: #2d3748 !important;
+}
+
+.form-group * {
+    color: #2d3748 !important;
+}
+
+/* FORCE DARK TEXT EVERYWHERE */
+body .settings-container,
+body .settings-container *:not(input):not(textarea):not(select) {
+    color: #2d3748 !important;
+}
+
+/* SPECIFIC INPUT TEXT COLOR */
+input, textarea, select {
+    color: #2d3748 !important;
+}
+
+input::placeholder, textarea::placeholder {
+    color: #a0aec0 !important;
+}
